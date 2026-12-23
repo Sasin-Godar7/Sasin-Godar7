@@ -108,6 +108,13 @@
   <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sasin-Godar7&layout=compact&theme=tokyonight&hide_border=true"/>
 </p>
 
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sasin-Godar7/Sasin-Godar7/output/snake-dark.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/Sasin-Godar7/Sasin-Godar7/output/snake.svg" />
+  </picture>
+</p>
 ---
 
 ## 🏆 Achievements
